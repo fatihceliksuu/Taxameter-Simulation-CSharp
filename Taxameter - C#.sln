@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Taxameter - C#", "Taxameter - C#\Taxameter - C#.csproj", "{DA1A0D70-76D0-4FB7-BE95-72CFF8831572}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DA1A0D70-76D0-4FB7-BE95-72CFF8831572}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DA1A0D70-76D0-4FB7-BE95-72CFF8831572}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DA1A0D70-76D0-4FB7-BE95-72CFF8831572}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DA1A0D70-76D0-4FB7-BE95-72CFF8831572}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {05E39B56-7A70-4412-A0CD-7D66C6090E04}
+	EndGlobalSection
+EndGlobal
